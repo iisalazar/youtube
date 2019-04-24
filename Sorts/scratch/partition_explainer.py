@@ -1,4 +1,6 @@
 # Not as helpful as I thought it would have been.
+import utils.transport
+import utils.session
 def partition_explainer(arr, low, high):
 	pivot = arr[low]
 	i = low								
